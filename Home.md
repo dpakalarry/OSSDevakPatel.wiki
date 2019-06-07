@@ -1,0 +1,2 @@
+## Missionpinball repository:
+One project I found was software that runs on pinball machines. Much of the first issues pertain to refactoring code, so while there aren't many existing resources that can do that, I can use IDEs such as visual studio to aid in my endeavor. In the end, I hope that I can work on a bigger project in ways that the current contributors might not necessarily want to do, but is still important. 
